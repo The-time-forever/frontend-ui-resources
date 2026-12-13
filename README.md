@@ -93,6 +93,7 @@
 | [Squoosh](https://squoosh.app/) | 在浏览器中压缩和转换图片。 |
 | [TinyPNG](https://tinypng.com/) | 压缩 PNG、JPEG 与 WebP 图片。 |
 | [Can I use](https://caniuse.com/) | 快速确认 CSS 与 Web API 特性的浏览器支持情况。 |
+| [BestJSON](https://bestjson.com/) | 在浏览器本地格式化、校验和对比 JSON 接口数据，无需注册。 |
 
 ## 贡献
 
